@@ -1,0 +1,14 @@
+#**irtuelle**mgebung
+.venv/
+
+# Python
+__py**che__/
+*.py**od]
+
+# SQLite
+*.db
+*.db-shm
+*.db-**l**# Umgebungsvariablen
+.env**env.*
+
+# Tests**pytest_cache/

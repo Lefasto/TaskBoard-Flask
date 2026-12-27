@@ -1,0 +1,65 @@
+@baseUrl = http://127.0.0.1:5000
+
+### Alle Aufgaben abrufen
+GET {{baseUrl}}/api/tasks
+
+
+### Aufgabe erstellen
+POST {{baseUrl}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Flask REST API entwickeln",
+  "description": "CRUD-Endpunkte implementieren"
+}
+
+
+### Einzelne Aufgabe abrufen
+GET {{baseUrl}}/api/tasks/1
+
+
+### Aufgabe bearbeiten
+PUT {{baseUrl}}/api/tasks/1
+Content-Type: application/json
+
+{
+  "title": "Flask REST API fertigstellen",
+  "description": "API testen",
+  "status": "Todo"
+}
+
+
+### Status ändern
+PATCH {{baseUrl}}/api/tasks/1/status
+Content-Type: application/json
+
+{
+  "status": "InProgress"
+}
+
+
+### Aufgabe löschen
+DELETE {{baseUrl}}/api/tasks/1
+
+
+### Ungültigen Titel testen
+POST {{baseUrl}}/api/tasks
+Content-Type: application/json
+
+{
+  "title": "",
+  "description": "Test"
+}
+
+
+### Ungültigen Status testen
+PATCH {{baseUrl}}/api/tasks/1/status
+Content-Type: application/json
+
+{
+  "status": "Unbekannt"
+}
+
+
+### Nicht vorhandene Aufgabe abrufen
+GET {{baseUrl}}/api/tasks/99999
